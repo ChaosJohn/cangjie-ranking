@@ -5,7 +5,7 @@
 *A curated ranking of Cangjie ecosystem projects on GitCode — auto-refreshed daily/weekly via GitHub Actions.*
 
 <!-- AUTO: snapshot:START -->
-*Last Automatic Update Time: 2026-12-06* · 数据快照 **1036** 项（322 curated + 0 新发现）
+*Last Automatic Update Time: 2026-12-07* · 数据快照 **1035** 项（322 curated + 0 新发现）
 <!-- AUTO: snapshot:END -->
 
 🌐 在线访问：<https://rank.cangjie-lang.cc/>
@@ -50,7 +50,7 @@ Top 10 by forks.
 | 2 | [CangjieSkills](https://gitcode.com/Cangjie-SIG/CangjieSkills) | 151 | 80 | Cangjie | 10 | 仓颉 AI Coding 必备神器，以极致效率实现仓颉编码自由 | 2026-10-14 |
 | 3 | [CangjieMagic](https://gitcode.com/Cangjie-TPC/CangjieMagic) | 1764 | 78 | Cangjie | 18 | 基于仓颉编程语言构建的 LLM Agent DSL，其主要特点包括：声明式 DSL、支持 MCP 协议，支持任务智能规划等。 | 2026-09-23 |
 | 4 | [cangjie_demo_spring_2025](https://gitcode.com/zhangyin_gitcode/cangjie_demo_spring_2025) | 6 | 72 | — | 0 |  | 2025-05-06 |
-| 5 | [ACEHarness](https://gitcode.com/Cangjie-SIG/ACEHarness) | 238 | 71 | TSX | 8 | 重构你的Agent生产力 \| Your team of AI | 2026-12-05 |
+| 5 | [ACEHarness](https://gitcode.com/Cangjie-SIG/ACEHarness) | 238 | 71 | TSX | 8 | 重构你的Agent生产力 \| Your team of AI | 2026-12-07 |
 | 6 | [fountain](https://gitcode.com/Cangjie-TPC/fountain) | 862 | 63 | — | 0 | fountain是一个用于服务器应用开发的综合工具库。  - 零配置文件，运行期零反射函数调用  - 环境变量和命令行参数配置  - 约定优于配置  - 深刻利用仓颉语言特性... | 2026-12-06 |
 | 7 | [fountain](https://gitcode.com/Cangjie-SIG/fountain) | 358 | 60 | Cangjie | 0 | 一个用于服务器应用开发的综合工具库。 - 零配置文件 - 环境变量和命令行参数配置 - 约定优于配置 - 深刻利用仓颉语言特性 - 只需要开发动态链接库，fboot负责加载、... | 2026-07-26 |
 | 8 | [redis-sdk](https://gitcode.com/Cangjie-TPC/redis-sdk) | 961 | 56 | Cangjie | 2 | 仓颉语言实现的Redis客户端SDK。接口设计兼容jedis接口语义，支持RESP2和RESP3协议，支持发布订阅模式，支持哨兵模式和集群模式。当前master分支适配仓颉1... | 2026-08-29 |
@@ -95,7 +95,7 @@ Top 10 by forks.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [cjbind](https://gitcode.com/Cangjie-TPC/cjbind) | 958 | 2 | Cangjie | 1 | 这是 https://github.com/cjbind/cjbind 的只读镜像 | 2026-11-04 |
 | 2 | [protobuf-format-cj](https://gitcode.com/Cangjie-TPC/protobuf-format-cj) | 924 | 1 | Cangjie | 1 | 根据 protobuf 数据，提供不同格式的序列化 | 2026-11-23 |
-| 3 | [fast-compress-cj](https://gitcode.com/Cangjie-TPC/fast-compress-cj) | 908 | 1 | Cangjie | 1 | 一个快速的压缩/解压缩库 | 2026-10-09 |
+| 3 | [fast-compress-cj](https://gitcode.com/Cangjie-TPC/fast-compress-cj) | 908 | 1 | Cangjie | 0 | 一个快速的压缩/解压缩库 | 2026-12-07 |
 | 4 | [fast-eventbus-cj](https://gitcode.com/Cangjie-TPC/fast-eventbus-cj) | 893 | 1 | Cangjie | 0 | 一种发布/订阅事件总线，为多线程应用程序中的高吞吐量而优化的强大事件总线。 | 2026-10-21 |
 | 5 | [msgpack4cj](https://gitcode.com/Cangjie-TPC/msgpack4cj) | 882 | 1 | Cangjie | 3 | msgpack格式二进制序列化库 | 2026-11-19 |
 
@@ -157,7 +157,7 @@ Top 10 by forks.
 | 2 | [CJ-NVIM](https://gitcode.com/Cangjie-SIG/CJ-NVIM) | 1526 | 0 | Lua | 1 |  | 2025-08-25 |
 | 3 | [tree-sitter-cangjie](https://gitcode.com/Cangjie-SIG/tree-sitter-cangjie) | 1180 | 5 | C | 2 |  | 2026-07-30 |
 | 4 | [cj2sql](https://gitcode.com/Cangjie-SIG/cj2sql) | 895 | 3 | Cangjie | 0 | 将仓颉代码转换成 SQL | 2026-05-02 |
-| 5 | [intellij-cangjie](https://gitcode.com/Cangjie-SIG/intellij-cangjie) | 880 | 2 | Kotlin | 2 | Intellij Platform 仓颉语言插件 | 2026-12-06 |
+| 5 | [intellij-cangjie](https://gitcode.com/Cangjie-SIG/intellij-cangjie) | 880 | 2 | Kotlin | 2 | Intellij Platform 仓颉语言插件 | 2026-12-07 |
 
 ### Web、网络与协议
 
@@ -167,8 +167,8 @@ Top 10 by forks.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [grpc-cj](https://gitcode.com/Cangjie-SIG/grpc-cj) | 1111 | 1 | Cangjie | 0 |  | 2025-08-13 |
 | 2 | [tea](https://gitcode.com/Cangjie-SIG/tea) | 1062 | 3 | Cangjie | 0 | 仓颉语言轻量级的、函数式的、高效的HTTP Web后端框架 | 2025-07-04 |
-| 3 | [cj_ftp](https://gitcode.com/Cangjie-SIG/cj_ftp) | 996 | 1 | Cangjie | 0 |  | 2025-05-29 |
-| 4 | [easyapi](https://gitcode.com/Cangjie-SIG/easyapi) | 995 | 1 | Cangjie | 1 | 轻量级Http服务框架 | 2025-07-14 |
+| 3 | [easyapi](https://gitcode.com/Cangjie-SIG/easyapi) | 996 | 1 | Cangjie | 1 | 轻量级Http服务框架 | 2025-07-14 |
+| 4 | [cj_ftp](https://gitcode.com/Cangjie-SIG/cj_ftp) | 996 | 1 | Cangjie | 0 |  | 2025-05-29 |
 | 5 | [dapr-cangjie-sdk](https://gitcode.com/Cangjie-SIG/dapr-cangjie-sdk) | 971 | 0 | Cangjie | 0 | Dapr Cangjie SDK是Dapr SDK的仓颉实现，实现了一个支持使用 HTTP 协议访问 Dapr 边车的客户端。 | 2026-03-23 |
 
 ### 图像处理
