@@ -5,7 +5,7 @@
 *A curated ranking of Cangjie ecosystem projects on GitCode — auto-refreshed daily/weekly via GitHub Actions.*
 
 <!-- AUTO: snapshot:START -->
-*Last Automatic Update Time: 2026-12-17* · 数据快照 **1004** 项（322 curated + 682 新发现）
+*Last Automatic Update Time: 2026-12-18* · 数据快照 **1005** 项（322 curated + 1 新发现）
 <!-- AUTO: snapshot:END -->
 
 🌐 在线访问：<https://rank.cangjie-lang.cc/>
@@ -29,7 +29,7 @@ Top 10 by stars. 完整排名与检索见 [在线榜单](https://rank.cangjie-la
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [CJASTHelper](https://gitcode.com/Cangjie-SIG/CJASTHelper) | 2133 | 4 | C++ | 4 | Cangjie Abstract Syntax Tree Helper | 2026-10-31 |
 | 2 | [CangjieMagic](https://gitcode.com/Cangjie-TPC/CangjieMagic) | 1766 | 78 | Cangjie | 18 | 基于仓颉编程语言构建的 LLM Agent DSL，其主要特点包括：声明式 DSL、支持 MCP 协议，支持任务智能规划等。 | 2026-09-23 |
-| 3 | [cactor](https://gitcode.com/Cangjie-SIG/cactor) | 1563 | 0 | Cangjie | 0 | 可用于构建分布式系统，提供完整Actor模型实现、企业级特性、分布式能力和先进状态管理，采用6层模块化架构，支持超高并发、超低延迟消息处理，性能基准测试达行业领先水平 | 2026-12-17 |
+| 3 | [cactor](https://gitcode.com/Cangjie-SIG/cactor) | 1564 | 0 | Cangjie | 0 | 可用于构建分布式系统，提供完整Actor模型实现、企业级特性、分布式能力和先进状态管理，采用6层模块化架构，支持超高并发、超低延迟消息处理，性能基准测试达行业领先水平 | 2026-12-17 |
 | 4 | [仓颉编程基础及应用_陈波_何睿_重庆大学](https://gitcode.com/Cangjie-SIG/Cangjie_Basics_Application) | 1550 | 2 | HTML | 0 | 《仓颉编程基础及应用》，清华大学出版社，2025年9月第1版： 1. 随书源代码；  2. PPT; 3.在线扩展阅读资料。 | 2025-11-17 |
 | 5 | [minimp3-cj](https://gitcode.com/Cangjie-SIG/minimp3-cj) | 1533 | 1 | Cangjie | 0 | 一个完全由仓颉语言实现的高性能MP3解码器，参照著名的minimp3 C库重新实现。该项目提供了完整的MP3音频解码功能，支持将MP3文件转换为PCM音频数据。 并在其基础上... | 2026-12-14 |
 | 6 | [CJ-NVIM](https://gitcode.com/Cangjie-SIG/CJ-NVIM) | 1526 | 0 | Lua | 1 |  | 2025-08-25 |
@@ -157,7 +157,7 @@ Top 10 by forks.
 | 2 | [CJ-NVIM](https://gitcode.com/Cangjie-SIG/CJ-NVIM) | 1526 | 0 | Lua | 1 |  | 2025-08-25 |
 | 3 | [tree-sitter-cangjie](https://gitcode.com/Cangjie-SIG/tree-sitter-cangjie) | 1181 | 6 | C | 2 |  | 2026-07-30 |
 | 4 | [cj2sql](https://gitcode.com/Cangjie-SIG/cj2sql) | 895 | 3 | Cangjie | 0 | 将仓颉代码转换成 SQL | 2026-05-02 |
-| 5 | [intellij-cangjie](https://gitcode.com/Cangjie-SIG/intellij-cangjie) | 880 | 2 | Kotlin | 2 | Intellij Platform 仓颉语言插件 | 2026-12-17 |
+| 5 | [intellij-cangjie](https://gitcode.com/Cangjie-SIG/intellij-cangjie) | 880 | 2 | Kotlin | 2 | Intellij Platform 仓颉语言插件 | 2026-12-18 |
 
 ### Web、网络与协议
 
@@ -205,7 +205,7 @@ Top 10 by forks.
 | 2 | [simplekv](https://gitcode.com/Cangjie-SIG/simplekv) | 1038 | 1 | Cangjie | 0 | simplekv是一个用Cangjie语言实现的高效、简洁的键值存储库，支持快速的数据查找、插入、删除，并具备排序数据获取、范围扫描、并发安全等高级功能，适用于需要高性能数据... | 2026-03-27 |
 | 3 | [alipay_sdk_cj](https://gitcode.com/Cangjie-SIG/alipay_sdk_cj) | 952 | 0 | Cangjie | 0 | AliPay Sdk for 仓颉 支付宝接口后端sdk，方便cangjie开发者快速接入支付宝的支付接口（目前只支持最广泛使用的商户直接接入模式，只支持最安全的RSA2，公... | 2025-07-02 |
 | 4 | [sql_builder](https://gitcode.com/Cangjie-SIG/sql_builder) | 950 | 6 | Cangjie | 3 | sql_builder 库是一个使用仓颉语言数据库ORM组件 | 2026-06-23 |
-| 5 | [mustache-cj](https://gitcode.com/Cangjie-SIG/mustache-cj) | 945 | 0 | Cangjie | 0 | 基于仓颉实现的mustache模板引擎 | 2026-12-16 |
+| 5 | [mustache-cj](https://gitcode.com/Cangjie-SIG/mustache-cj) | 945 | 0 | Cangjie | 0 | 基于仓颉实现的mustache模板引擎 | 2026-12-18 |
 <!-- AUTO: by-category:END -->
 
 ## Documentation
